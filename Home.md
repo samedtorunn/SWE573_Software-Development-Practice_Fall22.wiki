@@ -8,7 +8,9 @@ In this repository, you can check issues, researches, status of the project and 
 
 
 ### You can find project issues, labels and general progress via the "Issues" page. <br/>
-**[Issues](https://github.com/samedtorunn/SWE573_Software-Development-Practice_Fall22/issues)**
+* **[Issues](https://github.com/samedtorunn/SWE573_Software-Development-Practice_Fall22/issues)**
+
+* **[Project Requirements](https://github.com/samedtorunn/SWE573_Software-Development-Practice_Fall22/wiki/Project-Requirements)**
 
 ***
 
