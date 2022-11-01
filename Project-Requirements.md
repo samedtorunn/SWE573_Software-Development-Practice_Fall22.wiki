@@ -1,6 +1,7 @@
 # Requirements
 
 ---
+## Functional Requirements
 
 * The system shall let users to have only one email address for one account.
 * Users shall be able to login the website.
@@ -13,4 +14,6 @@
 * Users shall be able to comment on other posts.
 *
 
+## Non-functional Requirements
+* 
 ---
