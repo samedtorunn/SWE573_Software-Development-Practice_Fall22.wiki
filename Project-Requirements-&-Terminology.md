@@ -1,5 +1,3 @@
-# Requirements
-
 ## Terminology
 
 **Posts: This application has items called posts. Posts are (definition of the posts)**
