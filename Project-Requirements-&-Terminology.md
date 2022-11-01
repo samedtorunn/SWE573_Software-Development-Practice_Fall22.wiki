@@ -5,9 +5,10 @@
 ** Ex. Tweet: A post that has max 140 chars. Belongs to users.
 
 
-
 ---
-## Functional Requirements
+## Requirements
+
+### Functional Requirements
 
 * The system shall let users to have only one email address for one account.
 * Users shall be able to login the website.
@@ -20,7 +21,7 @@
 * Users shall be able to comment on other posts.
 
 
-## Non-functional Requirements
+### Non-functional Requirements
 * The system shall include a F.A.Q. page that can be reached via one click from every pages of the website.
 * When a post is created or kept by a user, the system must assign a unique post ID to newly created post. 
 * System shall display the posts with a thumbnail, if it is not only consisted of text.
