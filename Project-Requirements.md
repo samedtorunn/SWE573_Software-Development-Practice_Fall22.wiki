@@ -1,5 +1,13 @@
 # Requirements
 
+## Terminology
+
+**Posts: This application has items called posts. Posts are (definition of the posts)**
+
+** Ex. Tweet: A post that has max 140 chars. Belongs to users.
+
+
+
 ---
 ## Functional Requirements
 
