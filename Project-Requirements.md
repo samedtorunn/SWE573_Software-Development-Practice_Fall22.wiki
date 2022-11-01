@@ -18,4 +18,5 @@
 * The system shall include a F.A.Q. page that can be reached via one click from every pages of the website.
 * When a post is created or kept by a user, the system must assign a unique post ID to newly created post. 
 * System shall display the posts with a thumbnail, if it is not only consisted of text.
+* The website should be built in English.
 ---
