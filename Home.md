@@ -7,7 +7,7 @@ In this repository, you can check issues, researches, status of the project and 
 
 
 
-### You can find project issues, labels and general progress via the "Issues" page. <br/>
+### You can find project issues, details and general progress through the links below. <br/>
 * **[Issues](https://github.com/samedtorunn/SWE573_Software-Development-Practice_Fall22/issues)**
 
 * **[Project Requirements](https://github.com/samedtorunn/SWE573_Software-Development-Practice_Fall22/wiki/Project-Requirements)**
