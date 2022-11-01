@@ -12,6 +12,8 @@ In this repository, you can check issues, researches, status of the project and 
 
 * **[Project Requirements](https://github.com/samedtorunn/SWE573_Software-Development-Practice_Fall22/wiki/Project-Requirements)**
 
+* **[Mockups and User Stories](https://github.com/samedtorunn/SWE573_Software-Development-Practice_Fall22/wiki/SWE573-Project:-KeepItSocial-Mockups-&-User-Stories)**
+
 ***
 
 ### A research part is created to detail researches. <br/>
