@@ -7,7 +7,7 @@ I am **Samed Torun**. An MS student at Boğaziçi University, Software Engineeri
 
 In this repository, you can check issues, researches, status of the project and any necessary definitive information about this project.
 
-Project Name: **KeepItSocial**
+### Project Name: **KeepItSocial**
 
 Project Definition: The project will be a website where people can save and keep different posts from different parts of the internet. Users can follow each other and comment on each others' posts. 
 
