@@ -22,10 +22,13 @@ The milestone deadlines are as follows
 
 # Week 3
 
+* Requirements elicitation.
+
+# Week 4
 
 # Week 5
 
 * Strted to learn Django on [Udemy](https://www.udemy.com/course/python-django-the-practical-guide/)
 * [Watched tutorials about Django](https://www.youtube.com/watch?v=rI95wyHD_6k&list=PLCC34OHNcOtoYVT2654KIzait8_eYO_j5&index=2&ab_channel=Codemy.com)
 * Started the project and created 3 pages, that are not fully completed yet.
-* Added registration and login
+* Added registration and login (authentication).
