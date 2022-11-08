@@ -52,4 +52,8 @@
 * The system shall let moderators to delete posts or unsubscribe people from a group, if the moderator is authorized on the group.
 * The system shall let users to invite other users to groups as subscribers.
 
+* The system should be developed using Python (Django) or Java (Spring).
+* The system should use MySQL or MongoDB  as the database.
+
+
 ---
