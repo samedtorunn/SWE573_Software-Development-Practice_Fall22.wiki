@@ -23,8 +23,6 @@
 ---
 ## Requirements
 
-### Functional Requirements
-
 * The system shall let users to have only one email address for one account.
 * Users shall be able to login the website.
 * Visitors shall be able to signup the website.
@@ -51,6 +49,8 @@
 
 
 * The system shall let users to create different groups that include posts on any special topic, to interact each other around particular topics.
-* Users
+* The system shall let users who created group to authorize moderators within the group subscribers.
+* The system shall let moderators to delete posts or unsubscribe people from a group, if the moderator is authorized on the group.
+* The system shall let users to invite other users to groups as subscribers.
 
 ---
