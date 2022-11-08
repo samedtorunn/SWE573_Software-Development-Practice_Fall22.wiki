@@ -1,4 +1,4 @@
-## Terminology
+## I. Terminology
 
 **Post:** This application has items called posts. A post is basically collection of contents. These collection can include the following parts.
 <br>
@@ -21,7 +21,7 @@
 <br>
 
 ---
-## Requirements
+## II. Requirements
 
 * The system shall let users to have only one email address for one account.
 * Users shall be able to login the website.
