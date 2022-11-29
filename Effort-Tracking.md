@@ -36,6 +36,7 @@ The milestone deadlines are as follows
 # Nov 16-22
 
 * Created a monthly challenges web page for learning purposes.
+* No further efforts because of my sickness.
 
 # Nov 23-29
 
