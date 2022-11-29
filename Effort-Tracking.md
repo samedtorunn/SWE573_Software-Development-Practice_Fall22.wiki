@@ -32,3 +32,14 @@ The milestone deadlines are as follows
 * [Watched tutorials about Django](https://www.youtube.com/watch?v=rI95wyHD_6k&list=PLCC34OHNcOtoYVT2654KIzait8_eYO_j5&index=2&ab_channel=Codemy.com)
 * Started the project and created 3 pages, that are not fully completed yet.
 * Added registration and login (authentication).
+
+# Nov 16-22
+
+* Created a monthly challenges web page for learning purposes.
+
+# Nov 23-29
+
+* Kept learning Django and databases.
+* Created a blog web app for learning purposes. (The elements in it can be used in the main project).
+* Created a book store project to learn classes and databases with a better understanding. (The elements in it can be used in the main project)
+* No improvements on the main project.
