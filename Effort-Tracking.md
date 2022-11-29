@@ -32,6 +32,7 @@ The milestone deadlines are as follows
 * [Watched tutorials about Django](https://www.youtube.com/watch?v=rI95wyHD_6k&list=PLCC34OHNcOtoYVT2654KIzait8_eYO_j5&index=2&ab_channel=Codemy.com)
 * Started the project and created 3 pages, that are not fully completed yet.
 * Added registration and login (authentication).
+* HTML, CSS and Bootsrap implementations are learned. Templates & Statics.
 
 # Nov 9-15
 
