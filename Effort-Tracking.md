@@ -33,6 +33,11 @@ The milestone deadlines are as follows
 * Started the project and created 3 pages, that are not fully completed yet.
 * Added registration and login (authentication).
 
+# Nov 9-15
+
+* Creating dynamic URLs and pages is learned.
+* View functions methodologies are learned.
+
 # Nov 16-22
 
 * Created a monthly challenges web page for learning purposes.
@@ -43,5 +48,6 @@ The milestone deadlines are as follows
 * Kept learning Django and databases.
 * Created a blog web app for learning purposes. (The elements in it can be used in the main project).
 * Created a book store project to learn classes and databases with a better understanding. (The elements in it can be used in the main project)
+* Learned how classes work in Django.
 * Learned to execute CRUD Operations in a database.
 * No improvements on the main project.
