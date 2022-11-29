@@ -43,4 +43,5 @@ The milestone deadlines are as follows
 * Kept learning Django and databases.
 * Created a blog web app for learning purposes. (The elements in it can be used in the main project).
 * Created a book store project to learn classes and databases with a better understanding. (The elements in it can be used in the main project)
+> Learned to execute CRUD Operations in database.
 * No improvements on the main project.
