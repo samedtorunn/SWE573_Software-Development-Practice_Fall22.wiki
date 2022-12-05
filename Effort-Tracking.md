@@ -52,3 +52,9 @@ The milestone deadlines are as follows
 * Learned how classes work in Django.
 * Learned to execute CRUD Operations in a database.
 * No improvements on the main project.
+
+# Nov 30 - Dec 6
+* Edited the user authentication and register parts.
+* Added the post class.
+* Homepage and landing page outlines are added.
+* Learned about models and forms.
