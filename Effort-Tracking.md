@@ -58,3 +58,25 @@ The milestone deadlines are as follows
 * Added the post class.
 * Homepage and landing page outlines are added.
 * Learned about models and forms.
+
+# Dec 7 - Dec 13
+* Learnt to use Docker.
+* Dockerized the project.
+
+# Dec 14 - Dec 21
+* Post class and fields are edited.
+* UserProfile class is defined in addition to built-in user.
+* Like class is created.
+* Design is improved.
+* Profile page added.
+* Follow feature is added.
+
+# Dec 21 - Dec 28
+* Space class created for spaces part.
+* Comment class is created.
+* Comment feature is added.
+* Space feature is added.
+* Discover page is created.
+* User search added.
+* Post search added.
+* Project dockerized and deployed.
